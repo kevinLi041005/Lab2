@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Butterflies — Web Tech Lab 1</title>
+        <link rel="stylesheet" href="lab2.css"/>
+        <script src="lab2.js" defer></script>
+      </head>
+<body>
+    <header>
+        <h1>Butterflies — Web Tech Lab 1</h1>
+        <p>Explore various butterfly species and their scientific names.</p>
+    </header>
+<section  class="search-ui" aria-labelledby="search-heading">
+    <h2 id="search-heading" class="visually-hidden">Search</h2>
+    <label for="q">Search name/description:</label>
+    <input id="q" name="q" type="text" maxlength="20" autocomplete="off" aria-describedby="qHelp"/>
+    <button id="searchBtn" type="button">Search</button>
+    <small id="qHelp">Letters A–Z only, max 20 chars.</small>
+</section>
+<section class="type-filters" aria-labelledby="type-heading"></section>
+  <h2 id="type-heading" class="visually-hidden">Filter by genus</h2>
+  <label><input type="checkbox" name="type" value="Danaus" checked> Danaus</label>
+  <label><input type="checkbox" name="type" value="Heliconius" checked> Heliconius</label>
+  <label><input type="checkbox" name="type" value="Junonia" checked> Junonia</label>
+  <label><input type="checkbox" name="type" value="Lycaena" checked> Lycaena</label>
+  <label><input type="checkbox" name="type" value="Nymphalis" checked> Nymphalis</label>
+  <label><input type="checkbox" name="type" value="Papilio" checked> Papilio</label>
+  <label><input type="checkbox" name="type" value="Pieris"  checked> Pieris</label>
+  <label><input type="checkbox" name="type" value="Vanessa" checked> Vanessa</label>
+</section>
+
+<div id="liveResultsMount"></div>
+
+  <main>
+    <ol>
+      <!-- 1. Monarch -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Monarch details">
+            <tbody>
+              <tr>
+                <th scope="row">Scientific name</th>
+                <td><em>Danaus plexippus</em></td>
+              </tr>
+              <tr>
+                <th scope="row">Common name</th>
+                <td>Monarch</td>
+              </tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>
+                  3 1/2-4" (89-102 mm). Very large, with FW long and drawn out. Above,
+                  bright, burnt-orange with black veins and black margins sprinkled with
+                  white dots; FW tip broadly black interrupted by larger white and orange
+                  spots. Below, paler, duskier orange. 1 black spot appears between HW cell
+                  and margin on male above and below. Female darker with black veins smudged.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0010001.jpg" alt="Monarch photo 1">
+                    <img src="leedsbutterfly/images/0010002.jpg" alt="Monarch photo 2">
+                    <img src="leedsbutterfly/images/0010006.jpg" alt="Monarch photo 3">
+                    <img src="leedsbutterfly/images/0010004.jpg" alt="Monarch photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Monarch_butterfly" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 2. Zebra Longwing  -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Zebra Longwing details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Heliconius charitonius</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Zebra Longwing</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>3-3 3/8" (76-78 mm). Wings long and narrow. Jet-black above, banded with
+                  lemon-yellow (sometimes pale yellow). Beneath similar; bases of wings have crimson spots.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0020003.jpg" alt="Zebra Longwing photo 1">
+                    <img src="leedsbutterfly/images/0020004.jpg" alt="Zebra Longwing photo 2">
+                    <img src="leedsbutterfly/images/0020008.jpg" alt="Zebra Longwing photo 3">
+                    <img src="leedsbutterfly/images/0020015.jpg" alt="Zebra Longwing photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Heliconius_charithonia" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 3. Heliconius erato -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Crimson-patched Longwing details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Heliconius erato</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Crimson-patched Longwing</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>3-3 3/8" (76-86 mm). Wings long, narrow, and rounded. Black above, crossed on FW by broad
+                  crimson patch, and on HW by narrow yellow line. Below, similar but red is pinkish and HW has less yellow.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0030001.jpg" alt="Heliconius erato photo 1">
+                    <img src="leedsbutterfly/images/0030002.jpg" alt="Heliconius erato photo 2">
+                    <img src="leedsbutterfly/images/0030003.jpg" alt="Heliconius erato photo 3">
+                    <img src="leedsbutterfly/images/0030004.jpg" alt="Heliconius erato photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Heliconius_erato" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 4. Junonia coenia -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Common Buckeye details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Junonia coenia</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Common Buckeye</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>2-2 1/2" (51-63 mm). Wings scalloped; tawny to dark brown; 2 orange bars in FW cell; orange
+                  submarginal band on HW; diagonal white band on FW; bright eyespots above; lighter beneath.
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0040001.jpg" alt="Common Buckeye photo 1">
+                    <img src="leedsbutterfly/images/0040002.jpg" alt="Common Buckeye photo 2">
+                    <img src="leedsbutterfly/images/0040003.jpg" alt="Common Buckeye photo 3">
+                    <img src="leedsbutterfly/images/0040009.jpg" alt="Common Buckeye photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Junonia_coenia" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 5. Lycaena phlaeas -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="American Copper details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Lycaena phlaeas</em></td></tr>
+              <tr><th scope="row">Common name</th><td>American Copper</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>7/8-1 1/8" (22-28 mm). FW bright copper with dark spots; HW dark brown with copper margin; grayish undersides with black dots.</td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0050001.jpg" alt="American Copper photo 1">
+                    <img src="leedsbutterfly/images/0050002.jpg" alt="American Copper photo 2">
+                    <img src="leedsbutterfly/images/0050004.jpg" alt="American Copper photo 3">
+                    <img src="leedsbutterfly/images/0050005.jpg" alt="American Copper photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Lycaena_phlaeas" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 6. Nymphalis antiopa -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Mourning Cloak details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Nymphalis antiopa</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Mourning Cloak</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>2 7/8-3 3/8" (73-86 mm). Rich brownish-maroon above with ragged cream-yellow band and blue spots; ash-black below with blue-green chevrons.</td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0060007.jpg" alt="Mourning Cloak photo 1">
+                    <img src="leedsbutterfly/images/0060009.jpg" alt="Mourning Cloak photo 2">
+                    <img src="leedsbutterfly/images/0060021.jpg" alt="Mourning Cloak photo 3">
+                    <img src="leedsbutterfly/images/0060023.jpg" alt="Mourning Cloak photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Nymphalis_antiopa" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 7. Papilio cresphontes -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Giant Swallowtail details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Papilio cresphontes</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Giant Swallowtail</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>3 3/8-5 1/2" (86-140 mm). Very large; dark with two yellow bands; long spoon-shaped tails; yellow below with black veins and borders.</td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0070001.jpg" alt="Giant Swallowtail photo 1">
+                    <img src="leedsbutterfly/images/0070005.jpg" alt="Giant Swallowtail photo 2">
+                    <img src="leedsbutterfly/images/0070003.jpg" alt="Giant Swallowtail photo 3">
+                    <img src="leedsbutterfly/images/0070004.jpg" alt="Giant Swallowtail photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Papilio_cresphontes" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 8. Pieris rapae -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Cabbage White details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Pieris rapae</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Cabbage White</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>1 1/4-1 7/8" (32-48 mm). Milk-white above with charcoal FW tips; sex spots on FW; mustard-yellow below with speckling.</td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0080001.jpg" alt="Cabbage White photo 1">
+                    <img src="leedsbutterfly/images/0080002.jpg" alt="Cabbage White photo 2">
+                    <img src="leedsbutterfly/images/0080003.jpg" alt="Cabbage White photo 3">
+                    <img src="leedsbutterfly/images/0080004.jpg" alt="Cabbage White photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Pieris_rapae" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 9. Vanessa atalanta -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Red Admiral details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Vanessa atalanta</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Red Admiral</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>1 3/4-2 1/4" (44-57 mm). Black above with orange-red bars and white spots; mottled below with pink FW bar; blue patch on lower HW angle.</td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0090001.jpg" alt="Red Admiral photo 1">
+                    <img src="leedsbutterfly/images/0090006.jpg" alt="Red Admiral photo 2">
+                    <img src="leedsbutterfly/images/0090010.jpg" alt="Red Admiral photo 3">
+                    <img src="leedsbutterfly/images/0090011.jpg" alt="Red Admiral photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Vanessa_atalanta" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+
+      <!-- 10. Vanessa cardui -->
+      <li>
+        <article class="butterfly">
+          <table class="spec-table" aria-label="Painted Lady details">
+            <tbody>
+              <tr><th scope="row">Scientific name</th><td><em>Vanessa cardui</em></td></tr>
+              <tr><th scope="row">Common name</th><td>Painted Lady</td></tr>
+              <tr>
+                <th scope="row">Description</th>
+                <td>2-2 1/4" (51-57 mm). Salmon-orange with black blotches and white-spotted black FW tips; below with pink/olive/white pattern and small blue HW spots.</td>
+              </tr>
+              <tr>
+                <th scope="row">Images</th>
+                <td>
+                  <div class="photos table-photos">
+                    <img src="leedsbutterfly/images/0100003.jpg" alt="Painted Lady photo 1">
+                    <img src="leedsbutterfly/images/0100005.jpg" alt="Painted Lady photo 2">
+                    <img src="leedsbutterfly/images/0100006.jpg" alt="Painted Lady photo 3">
+                    <img src="leedsbutterfly/images/0100008.jpg" alt="Painted Lady photo 4">
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p><a class="wiki" href="https://en.wikipedia.org/wiki/Vanessa_cardui" target="_blank" rel="noopener">Wikipedia</a></p>
+        </article>
+      </li>
+    </ol>
+  </main>
+
+<footer>
+    <p>Source: <a href="http://www.josiahwang.com/dataset/leedsbutterfly/" target="_blank" rel="noopener">Leeds Butterfly Database (Owl)</a></p>
+  </footer>
+</body>
+</html>
